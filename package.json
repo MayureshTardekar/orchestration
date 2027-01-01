@@ -1,0 +1,17 @@
+{
+  "name": "agent-harness",
+  "version": "0.1.0",
+  "description": "Multi-agent coding harness: OpenCode plans, Antigravity codes, Codex audits, repeat until done.",
+  "type": "module",
+  "private": true,
+  "bin": {
+    "harness": "bin/harness.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test",
+    "harness": "node bin/harness.js"
+  }
+}

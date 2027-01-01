@@ -1,0 +1,10 @@
+{
+  "name": "demo-text-kit",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "Tiny zero-dependency text utilities used as a demo project for the agent harness.",
+  "scripts": {
+    "test": "node --test"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "roles": {
+    "implementer": {
+      "provider": "codex",
+      "model": null
+    }
+  },
+  "checks": [
+    "node --test"
+  ],
+  "limits": {
+    "maxPhases": 4,
+    "maxRoundsPerPhase": 2,
+    "maxPlanRevisions": 1,
+    "agentTimeoutMinutes": 15,
+    "checkTimeoutMinutes": 5
+  },
+  "gates": {
+    "plan": "human",
+    "commit": "auto"
+  }
+}

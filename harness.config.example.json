@@ -1,0 +1,56 @@
+{
+  "roles": {
+    "planner": {
+      "provider": "opencode",
+      "agent": "plan",
+      "model": "opencode/deepseek-v4.1-flash-free"
+    },
+    "planReviewer": {
+      "provider": "codex",
+      "model": null
+    },
+    "implementer": {
+      "provider": "antigravity",
+      "model": null
+    },
+    "auditor": {
+      "provider": "codex",
+      "model": null
+    },
+    "gate": {
+      "provider": "opencode",
+      "agent": "plan",
+      "model": "opencode/deepseek-v4.1-flash-free"
+    }
+  },
+  "providers": {
+    "opencode": {
+      "command": "opencode",
+      "extraArgs": []
+    },
+    "codex": {
+      "command": "codex",
+      "extraArgs": []
+    },
+    "antigravity": {
+      "command": "agy",
+      "mode": "auto",
+      "skipPermissions": false,
+      "extraArgs": []
+    }
+  },
+  "checks": [],
+  "limits": {
+    "maxPhases": 6,
+    "maxRoundsPerPhase": 3,
+    "maxPlanRevisions": 2,
+    "agentTimeoutMinutes": 30,
+    "checkTimeoutMinutes": 15
+  },
+  "gates": {
+    "plan": "human",
+    "commit": "auto"
+  },
+  "stateDir": ".harness/runs",
+  "branchPrefix": "harness/"
+}
